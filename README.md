@@ -30,3 +30,17 @@ Every numeric answer was machine-verified before writing (see below).
 | [DDCO-Assignment-1/verification/q4_q5_q8_cla_latch_nandnor_check.py](DDCO-Assignment-1/verification/q4_q5_q8_cla_latch_nandnor_check.py) | Q4 NAND/NOR constructions, Q5 CLA expressions vs real addition (all 512 cases), Q8 SR NOR latch behaviour |
 
 Run them with `python3 <file>`; they print OK lines and no dependencies are needed.
+
+## Module-wise exam answers (Modules 1 to 5)
+
+Written in the easy-VTU, memorization-first style. Every truth table, K-map, equation and numerical was machine-checked; every Verilog file was elaborated with Yosys.
+
+| Module | Answers | Contents |
+|---|---|---|
+| 1 | [Module1-Answers/](Module1-Answers/) + [Module1-Question-Answers/](Module1-Question-Answers/) | binary logic, gates, Boolean algebra, 22 verified K-maps, NAND/NOR, Verilog, car alarm and month-31 designs |
+| 2 | [Module2-Answers/](Module2-Answers/) | combinational design, adders, BCD adder, decoder, encoder, MUX, latches, flip-flops, excitation tables, counters, FSM, Verilog |
+| 3 | [Module3-Answers/](Module3-Answers/) | functional units, performance equation, endianness, alignment, instruction formats, addressing modes, ALP, RISC vs CISC |
+| 4 | [Module4-Answers/](Module4-Answers/) | I/O, memory-mapped I/O, polling, interrupts, daisy chain, DMA, arbitration, memory types, cache mapping, virtual memory |
+| 5 | [Module5-Answers/](Module5-Answers/) | single and multiple bus, fetch and store sequences, hardwired and microprogrammed control, pipelining and hazards |
+
+College-notes corrections found during the audit are recorded in [College-Notes-Module1-Checked.md](College-Notes-Module1-Checked.md).
