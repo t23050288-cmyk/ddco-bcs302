@@ -33,14 +33,23 @@ Run them with `python3 <file>`; they print OK lines and no dependencies are need
 
 ## Module-wise exam answers (Modules 1 to 5)
 
-Written in the easy-VTU, memorization-first style. Every truth table, K-map, equation and numerical was machine-checked; every Verilog file was elaborated with Yosys.
+Written in the easy-VTU, memorization-first style: definition, point-wise explanation, diagram, and a one-line "In short" summary. Every truth table, K-map, equation and numerical was checked by a program. Every Verilog file was synthesized (Yosys) and compared with its truth table on all input combinations.
 
-| Module | Answers | Contents |
-|---|---|---|
-| 1 | [Module1-Answers/](Module1-Answers/) + [Module1-Question-Answers/](Module1-Question-Answers/) | binary logic, gates, Boolean algebra, 22 verified K-maps, NAND/NOR, Verilog, car alarm and month-31 designs |
-| 2 | [Module2-Answers/](Module2-Answers/) | combinational design, adders, BCD adder, decoder, encoder, MUX, latches, flip-flops, excitation tables, counters, FSM, Verilog |
-| 3 | [Module3-Answers/](Module3-Answers/) | functional units, performance equation, endianness, alignment, instruction formats, addressing modes, ALP, RISC vs CISC |
-| 4 | [Module4-Answers/](Module4-Answers/) | I/O, memory-mapped I/O, polling, interrupts, daisy chain, DMA, arbitration, memory types, cache mapping, virtual memory |
-| 5 | [Module5-Answers/](Module5-Answers/) | single and multiple bus, fetch and store sequences, hardwired and microprogrammed control, pipelining and hazards |
+Each module has **topic files** (arranged by syllabus topic) and **paper-wise files** (all 8 papers: June/July 2024, June/July 2024 Supplementary, Dec 2023/Jan 2024, Dec 2024/Jan 2025, June/July 2025, June/July 2025 Makeup, Dec 2025/Jan 2026, and the Model paper). 183 questions in all, none missing.
+
+| Module | Topic files | Paper-wise files | Questions |
+|---|---|---|---|
+| 1 Boolean algebra, gates, K-map, NAND/NOR, Verilog | [Module1-Answers/](Module1-Answers/) | [Module1-Question-Answers/](Module1-Question-Answers/) | 42 |
+| 2 Combinational and sequential logic | [Module2-Answers/](Module2-Answers/) | [Module2-Question-Answers/](Module2-Question-Answers/) | 40 |
+| 3 Basic structure, instructions, addressing | [Module3-Answers/](Module3-Answers/) | [Module3-Question-Answers/](Module3-Question-Answers/) | 38 |
+| 4 I/O organization and memory system | [Module4-Answers/](Module4-Answers/) | [Module4-Question-Answers/](Module4-Question-Answers/) | 32 |
+| 5 Processing unit and pipelining | [Module5-Answers/](Module5-Answers/) | [Module5-Question-Answers/](Module5-Question-Answers/) | 32 |
+
+### What was added beyond the college notes
+- **Module 1:** Verilog (all modeling styles, delays, test bench, UDP), positive and negative logic, NAND/NOR associativity, essential prime implicants, car alarm and month-31 design problems.
+- **Module 2:** characteristic and excitation tables, 9:1 MUX from 2:1 MUXes, 4x1 MUX in three Verilog styles, 3:8 decoder and 8:3 encoder with generated truth tables, carry look ahead with propagate and generate, verified mod-6 counter.
+- **Module 3:** register transfer notation, assembly programs for auto increment, indirect and indexed addressing (each run on an interpreter), the effective address numerical, CISC versus RISC.
+- **Module 4:** centralized and distributed bus arbitration (distributed example simulated), vectored interrupts, daisy chain, DMA registers, cache mapping with the textbook 4096-block example.
+- **Module 5:** the textbook control sequences for Add (R3),R1, Move, store and unconditional branch (simulated on the data path), the 4-stage pipeline, stalls and the three hazard types.
 
 College-notes corrections found during the audit are recorded in [College-Notes-Module1-Checked.md](College-Notes-Module1-Checked.md).
